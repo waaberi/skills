@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Exam"
+  short_description: "Match past exams in a printable LaTeX practice paper"
+  default_prompt: "Use $create-exam to make a practice exam from my uploaded papers and solutions."
