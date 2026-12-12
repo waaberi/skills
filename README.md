@@ -20,11 +20,12 @@ I wrote these with Codex, drawing on [Lauren Tan (@poteto)](https://github.com/p
 
 ## Pull requests and reviews
 
-These nine skills are by [Theo Browne (@t3dotgg)](https://github.com/t3dotgg), from [tstack at 1085050](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills). Each copy includes the original MIT license.
+These ten skills are by [Theo Browne (@t3dotgg)](https://github.com/t3dotgg), from [tstack at 1b7c50e](https://github.com/t3dotgg/tstack/tree/1b7c50ecfdd85154180fa0282a75a7f635ea451e/skills). See the [original MIT license](licenses/tstack-MIT.txt).
 
 | Skill | Purpose |
 | --- | --- |
 | [babysit-pr](skills/babysit-pr) | Follow CI and review feedback |
+| [catch-up](skills/catch-up) | Review an old thread and resume or close out its work |
 | [council](skills/council) | Get independent reviews from multiple models |
 | [file-pr](skills/file-pr) | Open a pull request |
 | [full-send](skills/full-send) | Take a change through review and merge |
@@ -43,7 +44,7 @@ These nine skills are by [Theo Browne (@t3dotgg)](https://github.com/t3dotgg), f
 
 ## Use
 
-Copy the skill folders you want into your agent’s skills directory. Keep the folder names intact. Some PR skills call others, so check [tstack’s dependency list](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af#skills) before installing them individually. Review the permissions in full-send and full-stop before invoking them.
+Copy the skill folders you want into your agent’s skills directory. Keep the folder names intact. Some PR skills call others, so check [tstack’s dependency list](https://github.com/t3dotgg/tstack/tree/1b7c50ecfdd85154180fa0282a75a7f635ea451e#skills) before installing them individually. Review the permissions in full-send and full-stop before invoking them.
 
 [root]: https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-fix-root-causes
 [architect]: https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/architect
