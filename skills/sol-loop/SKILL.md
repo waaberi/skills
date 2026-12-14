@@ -61,9 +61,10 @@ Do not edit scoped files while review runs. Wait for the notice. Do not
 poll or start a second reviewer. Timeout, error, or no reply is not
 approval. On failure, cancel, verify stop, restart with the ledger.
 
-For code changes, read [code-smells](../code-smells/SKILL.md) and insert
-the relevant review questions directly in the brief. Omit that line if
-none apply. Do not add a reviewer or an extra round.
+Resolve [code-smells](../code-smells/SKILL.md) relative to this skill.
+Pass its absolute path in every review brief. If the reviewer cannot access
+the file, include its full contents verbatim. Leave question selection to
+the reviewer within the existing round budget.
 
 Round 1 brief (T3 children get no history):
 
@@ -72,7 +73,9 @@ Review only. Do not edit, commit, push, comment on PRs, or start subagents.
 Repo: <abs path> Base: <sha> Intent: <intent> Out of scope: <scope> Checks: <results>
 See: git diff <base> [-- <paths>]; git status --short (read untracked).
 Read surrounding code. Find bugs, broken callers, mismatch with intent.
-<Relevant review questions from code-smells>
+Read the entire code-smells skill at <absolute path or full text below>.
+Apply it in review mode. Decide independently which questions fit this
+round's scope, even if the author already did a self-review.
 Flag only risks introduced or amplified by this diff. Explain the concrete
 failure or future change that exposes each. Maintenance risks alone are nits.
 Skip style unless it hides a bug. Hold to the smallest change. Flag code,
