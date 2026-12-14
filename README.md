@@ -8,6 +8,7 @@ The agent skills I use across projects. Each folder in [skills](skills) contains
 | --- | --- |
 | [engineering-principles](skills/engineering-principles) | Trace a bug to its cause and weigh fixes |
 | [architecture](skills/architecture) | Decide where state and responsibilities belong |
+| [code-smells](skills/code-smells) | Catch recurring design problems in a diff or recent history |
 | [codebase-cleanup](skills/codebase-cleanup) | Remove redundant code while preserving behavior |
 | [automate-corrections](skills/automate-corrections) | Prevent a recurring mistake with a test, type or API change |
 | [verification](skills/verification) | Check whether a change actually works |
@@ -26,7 +27,7 @@ The agent skills I use across projects. Each folder in [skills](skills) contains
 | [full-stop](skills/full-stop) | Prepare a PR and leave the merge to me |
 | [leaving-pr-comments](skills/leaving-pr-comments) | Identify agent-authored GitHub comments |
 | [modernize](skills/modernize) | Reassess an older PR against the current codebase |
-| [sol-loop](skills/sol-loop) | Iterate on a review with GPT Sol |
+| [sol-loop](skills/sol-loop) | Iterate on a review with GPT-6.3 Astra by default |
 | [takeover](skills/takeover) | Finish existing work and preserve contributor credit |
 
 ## Writing and teaching
@@ -38,7 +39,7 @@ The agent skills I use across projects. Each folder in [skills](skills) contains
 
 ## Use
 
-Copy the folders you want from `skills/` into `~/.codex/skills/` or `~/.claude/skills/`. Some PR workflows call other skills. Check their dependencies and permissions before running them.
+Copy the folders you want from `skills/` into `~/.codex/skills/` or `~/.claude/skills/`. Some PR workflows call other skills. Include `code-smells` with `full-send`, `full-stop` and `sol-loop`. Check their dependencies and permissions before running them.
 
 ## Credits
 

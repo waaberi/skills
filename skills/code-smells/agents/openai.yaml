@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Smells"
+  short_description: "Catch spreading complexity in a diff or recent history"
+  default_prompt: "Use $code-smells to identify recurring design problems in recent changes and suggest the smallest fixes."
